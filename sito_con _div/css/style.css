@@ -1,0 +1,29 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+header {
+    background-size: cover;
+    background-position: center;
+}
+footer {
+    font-size: 0.95rem;
+}
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #fff;
+}
+.card-title {
+    color: #0d6efd;
+}
+form .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+form .btn-primary:hover {
+    background-color: #0b5ed7;
+}
+section.bg-light h2 {
+    color: #0d6efd;
+}
